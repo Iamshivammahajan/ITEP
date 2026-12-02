@@ -34,7 +34,7 @@ class Product_management:
 #Made object Products with 5 Product details
 products = [
     Product_management(101,"Laptop","Electronics",50000),
-    Product_management(102,"Phone","Electronics",30000),
+    Product_management(101,"Phone","Electronics",30000),
     Product_management(103,"Chair","Furniture", 8000),
     Product_management(104,"Table","Furniture", 12000),
     Product_management(105,"Headphones","Accessories", 5000)
